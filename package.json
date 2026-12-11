@@ -1,0 +1,16 @@
+{
+  "name": "quantangle",
+  "version": "0.1.0",
+  "description": "Architecture diagrams and diffs for every pull request. Thin open-source client for the Quantangle API.",
+  "keywords": ["architecture", "diagram", "terraform", "kubernetes", "docker-compose", "mcp", "github-action", "pull-request"],
+  "license": "MIT",
+  "homepage": "https://quantangle.ai/docs/cli",
+  "repository": { "type": "git", "url": "git+https://github.com/Quant-angle-ai/quantangle-cli.git" },
+  "bugs": { "url": "https://github.com/Quant-angle-ai/quantangle-cli/issues" },
+  "type": "module",
+  "bin": { "quantangle": "bin/quantangle.mjs" },
+  "files": ["bin", "src", "docs/demo.svg", "README.md", "LICENSE"],
+  "engines": { "node": ">=18.17" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "publishConfig": { "access": "public" }
+}

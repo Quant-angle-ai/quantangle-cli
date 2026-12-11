@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" role="img" aria-label="quantangle CLI demo: init, then diff against origin/main showing added and removed components">
+<title>quantangle CLI demo</title><rect width="720" height="330" rx="10" fill="#0d1117"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/><circle cx="42" cy="20" r="6" fill="#ffbd2e"/><circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<rect width="1" height="1" opacity="0"><animate id="clk" attributeName="x" from="0" to="1" begin="0s;clk.end+3.5s" dur="8s"/></rect><g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15">
+<text x="24" y="58" fill="#9aa4b8" opacity="0">$ quantangle init<animate attributeName="opacity" from="0" to="1" begin="clk.begin+0s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="85" fill="#7ee787" opacity="0">Wrote .github/workflows/architecture.yml<animate attributeName="opacity" from="0" to="1" begin="clk.begin+1.2s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="112" fill="#9aa4b8" opacity="0">$ quantangle diff --base origin/main<animate attributeName="opacity" from="0" to="1" begin="clk.begin+2.6s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="139" fill="#ffa657" opacity="0">Architecture drift: 2 added, 1 removed<animate attributeName="opacity" from="0" to="1" begin="clk.begin+3.8s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="166" fill="#e6edf3" opacity="0">Added:<animate attributeName="opacity" from="0" to="1" begin="clk.begin+4.6s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="193" fill="#7ee787" opacity="0">- orders-queue (queue)<animate attributeName="opacity" from="0" to="1" begin="clk.begin+5.0s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="220" fill="#7ee787" opacity="0">- worker (service)<animate attributeName="opacity" from="0" to="1" begin="clk.begin+5.4s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="247" fill="#e6edf3" opacity="0">Removed:<animate attributeName="opacity" from="0" to="1" begin="clk.begin+6.0s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="274" fill="#ff7b72" opacity="0">- legacy-cron (function)<animate attributeName="opacity" from="0" to="1" begin="clk.begin+6.4s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+<text x="24" y="301" fill="#79c0ff" opacity="0">https://quantangle.ai/r/Xk3...<animate attributeName="opacity" from="0" to="1" begin="clk.begin+7.2s" dur="0.01s" fill="freeze"/><set attributeName="opacity" to="0" begin="clk.end" dur="0.01s" fill="freeze"/></text>
+</g>
+</svg>
